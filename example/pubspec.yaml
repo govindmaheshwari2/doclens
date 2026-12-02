@@ -32,11 +32,11 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^2.0.0
 
-  url_launcher: ^6.2.5
+  url_launcher: ^6.3.2
 
   # Used by the "Gallery import" showroom entry to pick a photo from the
   # device gallery before running the detect → edit → warp pipeline on it.
-  image_picker: ^1.1.2
+  image_picker: ^1.2.3
   camera: ^0.12.1
   material_ui: ^1.11.0
 
