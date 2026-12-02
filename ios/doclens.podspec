@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'doclens'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Document scanner with native edge detection and 100% Flutter UI.'
   s.description      = <<-DESC
 Native-grade document edge detection (Apple Vision) + perspective warp, paired with fully customizable Flutter UI.

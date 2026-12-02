@@ -1,3 +1,9 @@
+## 0.1.1
+
+- Android: removed the Kotlin Gradle Plugin (KGP) from the plugin; it now uses
+  AGP's built-in Kotlin. Fixes the "plugins that apply Kotlin Gradle Plugin"
+  build warning (#21).
+
 ## 0.1.0
 
 - **Breaking:** requires Flutter >=3.47.0 / Dart ^3.13.0. Widgets now import
