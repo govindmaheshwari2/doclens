@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 group = "dev.doclens.doclens"
-version = "0.1.0"
+version = "0.1.1"
 
 allprojects {
     repositories {
